@@ -1,0 +1,18 @@
+{
+  "name": "Dual Klub: Mafiya & Bunker",
+  "short_name": "Dual Klub",
+  "description": "Mafiya va Bunker — 2 xil dunyo dizayni, aqlli AI botlar, Hotspot QR, Pass & Play va past internet uchun optimallashtirilgan ovozli chat paneli.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090d",
+  "theme_color": "#09090d",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
